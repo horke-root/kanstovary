@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>канцтовари</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="grey lighten-4">
+    <nav class="teal darken-3" aria-label="Основна навігація">
+        <div class="nav-wrapper container">
+            <a class="brand" href="#">канцтовари</a>
+            <ul class="right">
+                <li><a href="#cart">Кошик (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row">
+            <section id="catalog" class="col s12 l9">
+                <h1>Товари</h1>
+                <div class="row">
+                    <div class="col s12 m4">
+                        <article class="card product" data-id="1" data-price="145">
+                            <div class="card-image">
+                                <img src="notebook.jpg" alt="блокнот на спіралі">
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title">Блокнот на спіралі</h3>
+                                <p>145 грн</p>
+                                <div class="counter-wrapper" aria-label="Кількість блокнотів" role="group">
+                                    <button class="btn-flat" type="button" data-action="minus" aria-label="Зменшити кількість блокнотів">−</button>
+                                    <span data-counter aria-live="polite">1</span>
+                                    <button class="btn-flat" type="button" data-action="plus" aria-label="Збільшити кількість блокнотів">+</button>
+                                </div>
+                                <button class="btn-small teal darken-3" type="button" data-action="add" aria-label="Додати блокнот у кошик">У кошик</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col s12 m4">
+                        <article class="card product" data-id="2" data-price="89">
+                            <div class="card-image">
+                                <img src="pencils.jpg" alt="олівці">
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title">Набір олівців HB</h3>
+                                <p>89 грн</p>
+                                <div class="counter-wrapper" aria-label="Кількість наборів олівців" role="group">
+                                    <button class="btn-flat" type="button" data-action="minus" aria-label="Зменшити кількість наборів олівців">−</button>
+                                    <span data-counter aria-live="polite">1</span>
+                                    <button class="btn-flat" type="button" data-action="plus" aria-label="Збільшити кількість наборів олівців">+</button>
+                                </div>
+                                <button class="btn-small teal darken-3" type="button" data-action="add" aria-label="Додати набір олівців у кошик">У кошик</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col s12 m4">
+                        <article class="card product" data-id="3" data-price="129">
+                            <div class="card-image">
+                                <img src="markers.jpg" alt="текстові маркери">
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title">Текстові маркери</h3>
+                                <p>129 грн</p>
+                                <div class="counter-wrapper" aria-label="Кількість наборів маркерів" role="group">
+                                    <button class="btn-flat" type="button" data-action="minus" aria-label="Зменшити кількість наборів маркерів">−</button>
+                                    <span data-counter aria-live="polite">1</span>
+                                    <button class="btn-flat" type="button" data-action="plus" aria-label="Збільшити кількість наборів маркерів">+</button>
+                                </div>
+                                <button class="btn-small teal darken-3" type="button" data-action="add" aria-label="Додати маркери в кошик">У кошик</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <aside id="cart" class="col s12 l3">
+                <h2>Кошик</h2>
+                <div class="card-panel">
+                    <p id="empty-cart">Кошик порожній</p>
+                    <ul id="cart-items"></ul>
+                    <div class="divider"></div>
+                    <p class="total" aria-live="polite">Разом <strong id="total">0 грн</strong></p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="teal darken-3">
+        <p grey-text text-lighten-3">Кеда Максим 34 група</p>
+    </footer>
+</body>
+</html>
