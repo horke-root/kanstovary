@@ -89,6 +89,15 @@
                     <div class="divider"></div>
                     <p class="total" aria-live="polite">Разом <strong id="total">0 грн</strong></p>
                 </div>
+                <section id="checkout" class="card-panel" hidden>
+                    <h3>Оформити замовлення</h3>
+                    <form id="checkout-form">
+                        <label class="grey-text text-darken-3" for="phone">Номер телефону</label>
+                        <input id="phone" type="tel" autocomplete="tel" required>
+                        <button class="btn-small teal darken-3" type="submit">Підтвердити</button>
+                    </form>
+                    <p id="checkout-status" role="status" hidden></p>
+                </section>
             </aside>
         </div>
     </main>

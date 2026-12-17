@@ -3,6 +3,15 @@ const cartItems = document.querySelector('#cart-items');
 const emptyCart = document.querySelector('#empty-cart');
 const cartCount = document.querySelector('#cart-count');
 const cartTotal = document.querySelector('#total');
+const checkout = document.querySelector('#checkout');
+const checkoutForm = document.querySelector('#checkout-form');
+const checkoutStatus = document.querySelector('#checkout-status');
+
+checkoutForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    checkoutStatus.textContent = 'Дані для замовлення готові.';
+    checkoutStatus.hidden = false;
+});
 
 window.addEventListener('click', function (event) {
     const addButton = event.target.closest('button[data-cart]');
@@ -86,7 +95,14 @@ function showCart() {
     }
 
     cartItems.innerHTML = items;
-    emptyCart.hidden = count > 0;
     cartCount.textContent = count;
     cartTotal.textContent = total + ' грн';
+    toggleCartStatus();
+}
+
+function toggleCartStatus() {
+    const isEmpty = cartItems.children.length === 0;
+    emptyCart.hidden = !isEmpty;
+    checkout.hidden = isEmpty;
+    checkoutStatus.hidden = true;
 }

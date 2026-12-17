@@ -110,6 +110,11 @@ h1, h2 {
     margin-bottom: 0;
 }
 
+#checkout h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
 footer {
     padding-bottom: 24px;
 }
