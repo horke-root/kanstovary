@@ -87,6 +87,21 @@ h1, h2 {
     object-fit: cover;
 }
 
+.cart-counter {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 4px 0;
+}
+
+.cart-counter button {
+    padding: 0 6px;
+    border: 1px solid #ddd;
+    min-width: 28px;
+    height: 28px;
+    line-height: 26px;
+}
+
 #cart-items span {
     display: block;
 }
