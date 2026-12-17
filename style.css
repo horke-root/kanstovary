@@ -75,6 +75,18 @@ h1, h2 {
     margin-bottom: 10px;
 }
 
+.cart-product {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-product img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+}
+
 #cart-items span {
     display: block;
 }
